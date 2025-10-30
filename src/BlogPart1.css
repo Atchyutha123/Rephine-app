@@ -1,0 +1,85 @@
+.blogpart1{
+    background: linear-gradient(120deg, rgb(245, 247, 250) 0%, rgb(255, 255, 255) 40%, rgba(10, 42, 94, 0.063) 100%);
+    background: linear-gradient(75deg, rgb(255, 255, 255) 0%, rgba(59, 178, 115, 0.125) 100%);
+    padding: 50px 20px;
+}
+.blogpart1-1{
+    background-color: #fff;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    box-shadow: 0px 4px 6px #888;
+    border-radius: 10px;
+    
+}
+.blogpart1-2 img{
+    width: 100%;
+    height: auto;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+.blogpart1-2-1{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+.blogpart1-2-2 p{
+    padding-top: 20px;
+    font-size: 18px;
+    color: #0a2a5e;
+    font-weight: 600;
+}
+.blogpart1-2-2 span{
+    color: rgb(59, 178, 115);
+}
+.blogpart1-2-3 h2{
+    font-size: 21px;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+.blogpart1-2-3 p{
+    color: #888;
+    font-size: 15px;
+    font-weight: 200;
+}
+.blogpart1-2-4{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+.blogpart1-2-5{
+    display: flex;
+    gap: 20px;
+}
+.blogpart1-2-5 p{
+    color: #888;
+    font-size: 16px;
+    margin-top: 5px;
+}
+.blogpart1-2-6{
+    display: flex;
+    gap: 10px; 
+}
+.blogpart1-2-7{
+    color: oklch(85.2% .199 91.936);
+    fill: oklch(85.2% .199 91.936);
+}
+.blogpart1-2-9 button{
+    background: linear-gradient(90deg, rgb(59, 178, 115) 0%, rgb(10, 42, 94) 100%) ;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+}
+@media(min-width:320px) and (max-width:767px){
+    .blogpart1-1{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;   
+    }
+    .blogpart1-2-4{
+        display: flex;
+        flex-direction: column;
+    }
+}

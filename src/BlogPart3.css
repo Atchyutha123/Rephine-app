@@ -1,0 +1,134 @@
+.exclusiveaccess {
+  width: 90%;
+  max-width: 1400px;
+  margin: 30px auto;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 px 20px rgba(20, 17, 17, 0.05);
+  padding: 20px 20px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+}
+
+.exclusiveaccess::before {
+  width: 250px;
+  height: 250px;
+  top: -100px;
+  left: -100px;
+}
+.exclusiveaccess::after {
+  width: 300px;
+  height: 300px;
+  bottom: -120px;
+  right: -120px;
+}
+
+.exclusiveaccess .para {
+  display: inline-block;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 30px;
+  padding: 6px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #0d3a5c;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.exclusiveaccess h2 {
+  font-size: 32px;
+  color: #0d2d4d;
+  font-weight: 700;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.exclusiveaccess h2 span {
+  background: linear-gradient(90deg, #2eaf71, #013c73)text;
+  color: transparent;
+}
+
+.exclusiveaccess p {
+  font-size: 16px;
+  color: #555f68;
+  margin-bottom: 40px;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* Input and button layout */
+.exclusiveaccess .input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  z-index: 1;
+}
+
+.exclusiveaccess .input input {
+  width: 320px;
+  padding: 15px 20px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  font-size: 15px;
+  color: #333;
+  background-color: #fdfdfd;
+  transition: box-shadow 0.3s ease;
+}
+
+.exclusiveaccess .input input:focus {
+  box-shadow: 0 4px 15px rgba(0, 100, 200, 0.2);
+}
+
+.exclusiveaccess .input button {
+  padding: 15px 30px;
+  border-radius: 30px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(90deg, #2eaf71, #013c73);
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.exclusiveaccess .input button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 70, 140, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .exclusiveaccess {
+    padding: 40px 20px;
+  }
+
+  .exclusiveaccess h2 {
+    font-size: 26px;
+  }
+
+  .exclusiveaccess .input {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .exclusiveaccess .input input {
+    width: 100%;
+  }
+
+  .exclusiveaccess .input button {
+    width: 100%;
+  }
+}

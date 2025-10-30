@@ -1,0 +1,34 @@
+.homepart5-1{
+    background: linear-gradient(90deg, rgb(59, 178, 115) 0%, rgb(10, 42, 94) 100%);
+    padding: 20px;
+}
+.homepart5-2{
+    text-align: center;
+    max-width: 800px;
+    margin: 0px auto;
+}
+.homepart5-3 h2{
+    font-size: 33px;
+    color: #fff;
+}
+.homepart5-3 p{
+    font-size: 20px;
+    color: #fff;
+}
+.homepart5-4 button{
+    background-color: #fff;
+    max-width: 150px;
+    width: 100%;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+    color: #0a2a5e;
+    cursor: pointer;
+}
+.homepart5-4:hover{
+    transform: scale(1.1);
+}
+
+@media(min-width:320px) and (max-width:767px){
+    
+}
